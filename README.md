@@ -88,13 +88,13 @@ src/
 
 ```bash
 # En ~/.npmrc
-@nodosaipien:registry=https://npm.pkg.github.com
+@nodosapien:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
 ```
 
 ```bash
 export NODE_AUTH_TOKEN=<TU_TOKEN>
-pnpm add -g @nodosaipien/tg-dev-bridge
+pnpm add -g @nodosapien/tg-dev-bridge
 ```
 
 **Desde el código fuente:**
@@ -245,7 +245,7 @@ pnpm run test:security
 
 ## 📦 Publicar una Nueva Versión
 
-El workflow [`.github/workflows/publish.yml`](./.github/workflows/publish.yml) publica `@nodosaipien/tg-dev-bridge` en GitHub Packages.
+El workflow [`.github/workflows/publish.yml`](./.github/workflows/publish.yml) publica `@nodosapien/tg-dev-bridge` en GitHub Packages.
 
 1. Actualiza `version` en `package.json` y ejecuta `pnpm install` para refrescar el lockfile.
 2. Haz commit y push a `main`.

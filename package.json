@@ -1,5 +1,5 @@
 {
-  "name": "@nodosaipien/tg-dev-bridge",
+  "name": "@nodosapien/tg-dev-bridge",
   "version": "1.0.0",
   "description": "Bridge de ChatOps para notificaciones de agentes de desarrollo a Telegram",
   "type": "module",

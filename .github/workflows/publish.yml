@@ -64,6 +64,6 @@ jobs:
       # pnpm 12 intenta OIDC trusted publishing contra GitHub Packages y el upload
       # falla con 403; npm CLI es la ruta documentada por GitHub para publicar.
       - name: Publish package
-        run: npm publish
+        run: npm publish --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

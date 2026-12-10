@@ -1,0 +1,5 @@
+# pnpm 12 aborta el install (strictDepBuilds) si un paquete con build script
+# no está aprobado. esbuild es dependencia transitiva de tsx (scripts de
+# desarrollo y de la suite de seguridad).
+allowBuilds:
+  esbuild: true

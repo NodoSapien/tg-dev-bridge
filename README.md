@@ -87,8 +87,13 @@ src/
 **Desde GitHub Packages** (requiere un token con scope `read:packages`):
 
 ```bash
-pnpm config set @nodosaipien:registry https://npm.pkg.github.com
-pnpm config set //npm.pkg.github.com/:_authToken <TU_TOKEN>
+# En ~/.npmrc
+@nodosaipien:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
+```
+
+```bash
+export NODE_AUTH_TOKEN=<TU_TOKEN>
 pnpm add -g @nodosaipien/tg-dev-bridge
 ```
 
@@ -248,3 +253,6 @@ El workflow [`.github/workflows/publish.yml`](./.github/workflows/publish.yml) p
 4. El workflow ejecuta typecheck, build y tests de seguridad antes de publicar (también puede lanzarse manualmente con `workflow_dispatch`).
 
 La autenticación usa el `GITHUB_TOKEN` del workflow, así que no hace falta configurar secretos adicionales.
+
+> [!NOTE]
+> El primer publish crea el paquete como **privado**. Si quieres que cualquiera pueda instalarlo, cámbialo a público en la configuración del paquete (Packages → tu paquete → Package settings → Change visibility). La instalación desde GitHub Packages siempre requiere un token, incluso para paquetes públicos.

@@ -1,8 +1,13 @@
 {
-  "name": "tg-dev-bridge",
+  "name": "@nodosaipien/tg-dev-bridge",
   "version": "1.0.0",
   "description": "Bridge de ChatOps para notificaciones de agentes de desarrollo a Telegram",
   "type": "module",
+  "files": [
+    "dist/",
+    "profiles/",
+    ".env.example"
+  ],
   "bin": {
     "tg-dev-bridge": "./dist/presentation/cli/index.js",
     "tg-bridge": "./dist/presentation/cli/index.js",
@@ -10,6 +15,7 @@
     "tg-bridge-mcp": "./dist/presentation/mcp/server.js"
   },
   "scripts": {
+    "prepack": "pnpm run build",
     "build": "tsc",
     "typecheck": "tsc --noEmit",
     "test:security": "tsx scripts/verify-security.ts",
@@ -24,8 +30,19 @@
     "agentic",
     "claude-code"
   ],
-  "author": "",
+  "author": "NodoSapiens",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NodoSapien/tg-dev-bridge.git"
+  },
+  "homepage": "https://github.com/NodoSapien/tg-dev-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/NodoSapien/tg-dev-bridge/issues"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.6.1",
     "commander": "^13.1.0",

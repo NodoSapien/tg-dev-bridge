@@ -82,9 +82,20 @@ src/
 
 ## ⚡ Instalación y Setup en 1 Minuto
 
-### 1. Inicializar el proyecto
+### 1. Instalar el paquete
+
+**Desde GitHub Packages** (requiere un token con scope `read:packages`):
+
 ```bash
-git clone <tu-repositorio> tg-dev-bridge
+pnpm config set @nodosaipien:registry https://npm.pkg.github.com
+pnpm config set //npm.pkg.github.com/:_authToken <TU_TOKEN>
+pnpm add -g @nodosaipien/tg-dev-bridge
+```
+
+**Desde el código fuente:**
+
+```bash
+git clone https://github.com/NodoSapien/tg-dev-bridge
 cd tg-dev-bridge
 ./scripts/setup-template.sh
 ```
@@ -224,3 +235,16 @@ pnpm run build
 # Ejecutar suite de pruebas de seguridad
 pnpm run test:security
 ```
+
+---
+
+## 📦 Publicar una Nueva Versión
+
+El workflow [`.github/workflows/publish.yml`](./.github/workflows/publish.yml) publica `@nodosaipien/tg-dev-bridge` en GitHub Packages.
+
+1. Actualiza `version` en `package.json` y ejecuta `pnpm install` para refrescar el lockfile.
+2. Haz commit y push a `main`.
+3. Crea una Release con un tag `vX.Y.Z` que coincida con `package.json`.
+4. El workflow ejecuta typecheck, build y tests de seguridad antes de publicar (también puede lanzarse manualmente con `workflow_dispatch`).
+
+La autenticación usa el `GITHUB_TOKEN` del workflow, así que no hace falta configurar secretos adicionales.

@@ -34,7 +34,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/NodoSapien/tg-dev-bridge.git"
+    "url": "https://github.com/NodoSapien/tg-dev-bridge.git"
   },
   "homepage": "https://github.com/NodoSapien/tg-dev-bridge#readme",
   "bugs": {

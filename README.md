@@ -5,16 +5,6 @@
   <source media="(max-width: 600px)" srcset="./assets/readme/hero-mobile.svg" />
   <img src="./assets/readme/hero.svg" width="100%" alt="tg-dev-bridge: Tu agente avisa en Telegram al terminar tareas, alertar incidentes o lanzar versiones." />
 </picture>
-
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/readme/flow-mobile.svg" />
-  <img src="./assets/readme/flow.svg" width="100%" alt="Reporte → Perfil → Filtro → Telegram" />
-</picture>
-
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/readme/terminal-mobile.svg" />
-  <img src="./assets/readme/terminal.svg" width="100%" alt="Terminal: tg-bridge -d &quot;Cambio 1&quot; -n &quot;Paso 1&quot; ; tg-bridge init deploy-alert --preset release-notes ; cat payload.json | tg-bridge --stdin" />
-</picture>
 <!-- animated-readme:end -->
 
 Puente empresarial de **ChatOps** desacoplado (**CLI + MCP Server**) diseñado para conectar agentes de desarrollo en terminal (**Claude Code**, **OpenCode**, **AgU**, **Cursor**) y pipelines de CI/CD con grupos de Telegram.
@@ -24,6 +14,13 @@ Permite generar y operar múltiples perfiles de bots (reportes de desarrollo, la
 ---
 
 ## 🤖 AI Agent Primer (Lectura Rápida para Agentes de IA)
+
+<!-- animated-readme:start flow -->
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/readme/flow-mobile.svg" />
+  <img src="./assets/readme/flow.svg" width="100%" alt="Reporte → Perfil → Filtro → Telegram" />
+</picture>
+<!-- animated-readme:end flow -->
 
 > **Contexto para Agentes Autónomos:** Si fuiste invocado para operar en este repositorio o para usar `tg-bridge`, lee este resumen ejecutivo:
 
@@ -184,6 +181,13 @@ claude mcp add release-bot node $(pwd)/dist/presentation/mcp/server.js --profile
 ---
 
 ## 🖥️ Uso desde Terminal (CLI)
+
+<!-- animated-readme:start terminal -->
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/readme/terminal-mobile.svg" />
+  <img src="./assets/readme/terminal.svg" width="100%" alt="Terminal: tg-bridge -d &quot;Cambio 1&quot; -n &quot;Paso 1&quot; ; tg-bridge init deploy-alert --preset release-notes ; cat payload.json | tg-bridge --stdin" />
+</picture>
+<!-- animated-readme:end terminal -->
 
 ### 1. Reporte de Desarrollo (Perfil `dev-update` por defecto)
 ```bash

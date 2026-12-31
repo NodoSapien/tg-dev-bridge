@@ -1,0 +1,83 @@
+{
+  "repo": "NodoSapien/tg-dev-bridge",
+  "lang": "es",
+  "accent": "cyan",
+  "motif": "senal",
+  "title": "tg-dev-bridge",
+  "tagline": {
+    "text": "Tu agente avisa en Telegram al terminar tareas, alertar incidentes o lanzar versiones.",
+    "evidence": {
+      "file": "README.md",
+      "quote": "Envía reportes estructurados a Telegram al terminar tareas, alertar incidentes o lanzar versiones."
+    }
+  },
+  "badge": {
+    "text": "CLI + servidor MCP",
+    "evidence": {
+      "file": "README.md",
+      "quote": "**CLI + MCP Server**"
+    }
+  },
+  "scenes": [
+    "hero",
+    "flow",
+    "terminal"
+  ],
+  "flow": [
+    {
+      "title": "Reporte",
+      "detail": "Desde un agente o la terminal",
+      "evidence": {
+        "file": "README.md",
+        "quote": "conectar agentes de desarrollo en terminal"
+      }
+    },
+    {
+      "title": "Perfil",
+      "detail": "Un JSON define cada bot",
+      "evidence": {
+        "file": "README.md",
+        "quote": "mediante archivos declarativos JSON en `profiles/`"
+      }
+    },
+    {
+      "title": "Filtro",
+      "detail": "Se detiene si reconoce una clave",
+      "evidence": {
+        "file": "README.md",
+        "quote": "El sistema **aborta inmediatamente** si incluyes tokens de GitHub"
+      }
+    },
+    {
+      "title": "Telegram",
+      "detail": "Llega al grupo del equipo",
+      "evidence": {
+        "file": "README.md",
+        "quote": "con grupos de Telegram"
+      }
+    }
+  ],
+  "terminal": [
+    {
+      "text": "tg-bridge -d \"Cambio 1\" -n \"Paso 1\"",
+      "evidence": {
+        "file": "README.md",
+        "quote": "tg-bridge -d \"Cambio 1\" -n \"Paso 1\""
+      }
+    },
+    {
+      "text": "tg-bridge init deploy-alert --preset release-notes",
+      "evidence": {
+        "file": "README.md",
+        "quote": "tg-bridge init deploy-alert --preset release-notes"
+      }
+    },
+    {
+      "text": "cat payload.json | tg-bridge --stdin",
+      "evidence": {
+        "file": "README.md",
+        "quote": "cat payload.json | tg-bridge --stdin"
+      }
+    }
+  ]
+}

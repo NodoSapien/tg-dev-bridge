@@ -1,5 +1,22 @@
 # tg-dev-bridge 🚀 (Bot Factory & Template Engine)
 
+<!-- animated-readme:start -->
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/readme/hero-mobile.svg" />
+  <img src="./assets/readme/hero.svg" width="100%" alt="tg-dev-bridge: Tu agente avisa en Telegram al terminar tareas, alertar incidentes o lanzar versiones." />
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/readme/flow-mobile.svg" />
+  <img src="./assets/readme/flow.svg" width="100%" alt="Reporte → Perfil → Filtro → Telegram" />
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/readme/terminal-mobile.svg" />
+  <img src="./assets/readme/terminal.svg" width="100%" alt="Terminal: tg-bridge -d &quot;Cambio 1&quot; -n &quot;Paso 1&quot; ; tg-bridge init deploy-alert --preset release-notes ; cat payload.json | tg-bridge --stdin" />
+</picture>
+<!-- animated-readme:end -->
+
 Puente empresarial de **ChatOps** desacoplado (**CLI + MCP Server**) diseñado para conectar agentes de desarrollo en terminal (**Claude Code**, **OpenCode**, **AgU**, **Cursor**) y pipelines de CI/CD con grupos de Telegram.
 
 Permite generar y operar múltiples perfiles de bots (reportes de desarrollo, lanzamientos, bugs, alertas operativas) mediante archivos declarativos JSON en `profiles/`, sin tocar una sola línea de código fuente.
@@ -199,7 +216,7 @@ EOF
 ## 🛡️ Seguridad Empresarial y Auditoría
 
 Este repositorio incluye auditoría formal de seguridad bajo `ai-first-security-auditor`:
-- **DLP Activo:** Expresiones regulares de alta entropía para AWS, GitHub PATs, Anthropic/OpenAI keys, JWTs y URLs de base de datos.
+- **DLP Activo:** Expresiones regulares fijas para AWS, GitHub PATs, Anthropic/OpenAI keys, JWTs y URLs de base de datos.
 - **Protección contra Path Traversal (CWE-22):** Confinamiento canónico con `fs.realpathSync`.
 - **Subprocesos Seguros (CWE-78):** Invocaciones de Git con `shell: false`, timeouts de 3s y buffers acotados.
 - **Sanitización de Errores (CWE-209):** Ofuscación automática de tokens en URLs y respuestas de error.

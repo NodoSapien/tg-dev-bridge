@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="580.6" viewBox="0 0 420 580.6" role="img" aria-label="tg-dev-bridge: Tu agente avisa en Telegram al terminar tareas, alertar incidentes o lanzar versiones.">
+<title>tg-dev-bridge: Tu agente avisa en Telegram al terminar tareas, alertar incidentes o lanzar versiones.</title>
+<style>
+svg{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}.rise{animation:rise .7s ease-out backwards}@keyframes key{from{opacity:0}}.key{animation:key 1ms backwards}@keyframes caret{50%{opacity:0}}.caret{animation:caret 1.1s steps(1) infinite}@keyframes grow{from{transform:scaleX(0)}}.grow{transform-origin:26px 0;animation:grow 1.4s .5s ease-out backwards}
+@media (prefers-color-scheme:light){.ui [fill="#08090c"]{fill:#ffffff}.ui [fill="#f2f5f9"]{fill:#1f2328}.ui [fill="#98a2b3"]{fill:#59636e}.ui [stroke="#232833"]{stroke:#d1d9e0}.ui [fill="#22d3ee"]{fill:#0e7490}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g class="ui">
+<rect x=".5" y=".5" width="419" height="579.6" rx="10" fill="#08090c" stroke="#232833"/>
+<text class="key" style="animation-delay:0ms" x="26.0" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">C</text>
+<text class="key" style="animation-delay:45ms" x="34.1" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">L</text>
+<text class="key" style="animation-delay:90ms" x="42.1" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">I</text>
+<text class="key" style="animation-delay:180ms" x="58.2" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">+</text>
+<text class="key" style="animation-delay:270ms" x="74.4" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">s</text>
+<text class="key" style="animation-delay:315ms" x="82.4" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">e</text>
+<text class="key" style="animation-delay:360ms" x="90.5" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">r</text>
+<text class="key" style="animation-delay:405ms" x="98.5" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">v</text>
+<text class="key" style="animation-delay:450ms" x="106.6" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">i</text>
+<text class="key" style="animation-delay:495ms" x="114.7" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">d</text>
+<text class="key" style="animation-delay:540ms" x="122.7" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">o</text>
+<text class="key" style="animation-delay:585ms" x="130.8" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">r</text>
+<text class="key" style="animation-delay:675ms" x="146.9" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">M</text>
+<text class="key" style="animation-delay:720ms" x="155.0" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">C</text>
+<text class="key" style="animation-delay:765ms" x="163.0" y="58" font-size="13.0" fill="#22d3ee" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">P</text>
+<rect class="caret" x="175.1" y="47" width="7" height="14" fill="#22d3ee"/>
+<text x="26" y="112" font-size="40" fill="#f2f5f9" class="rise" font-weight="700">tg-dev-bridge</text>
+<g class="rise" style="animation-delay:300ms"><text x="26" y="147.2" font-size="16" fill="#98a2b3">Tu agente avisa en Telegram al terminar</text></g>
+<g class="rise" style="animation-delay:460ms"><text x="26" y="170.4" font-size="16" fill="#98a2b3">tareas, alertar incidentes o lanzar</text></g>
+<g class="rise" style="animation-delay:620ms"><text x="26" y="193.6" font-size="16" fill="#98a2b3">versiones.</text></g>
+<g class="grow">
+<rect x="26.0" y="512.6" width="353.1" height="5" fill="#3178c6"/>
+<rect x="379.1" y="512.6" width="8.6" height="5" fill="#89e051"/>
+<rect x="387.7" y="512.6" width="6.3" height="5" fill="#384d54"/>
+</g>
+<circle cx="30.0" cy="533.6" r="4" fill="#3178c6"/><text x="40" y="537.6" font-size="12" fill="#98a2b3">TypeScript 96 %</text>
+<circle cx="214.0" cy="533.6" r="4" fill="#89e051"/><text x="224" y="537.6" font-size="12" fill="#98a2b3">Shell 2 %</text>
+<circle cx="30.0" cy="553.6" r="4" fill="#384d54"/><text x="40" y="557.6" font-size="12" fill="#98a2b3">Dockerfile 2 %</text>
+</g>
+<svg x="24" y="207.6" width="372" height="279" viewBox="0 0 360 270">
+<style>
+@keyframes art-go{0%{transform:translate(-76px,22px);opacity:0}8%{opacity:1}22%{transform:translate(-40px,7px)}40%,50%{transform:none}70%{transform:translate(40px,7px)}90%{transform:translate(76px,22px);opacity:1}97%,100%{transform:translate(76px,22px);opacity:0}}
+.art-go{animation:art-go 7s ease-in-out infinite}
+@keyframes art-stop{0%,52%{transform:translate(-76px,22px);opacity:0}58%{opacity:1}74%{transform:translate(-38px,7px)}79%{transform:translate(-50px,11px)}84%{transform:translate(-44px,9px);opacity:1}95%,100%{transform:translate(-44px,9px);opacity:0}}
+.art-stop{animation:art-stop 7s ease-in-out infinite}
+@keyframes art-msg{0%,86%{transform:translateY(0)}92%{transform:translateY(-5px)}100%{transform:translateY(0)}}
+.art-msg{animation:art-msg 7s ease-in-out infinite}
+@keyframes art-cur{50%{opacity:0}}
+.art-cur{animation:art-cur 1.1s steps(1) infinite}
+@keyframes art-flow{to{stroke-dashoffset:-24}}
+.art-flow{animation:art-flow 3s linear infinite}
+</style>
+<path class="art-flow" d="M112 236H252" stroke="#0e8ba0" stroke-opacity="0.9" stroke-width="3" stroke-dasharray="16 8" stroke-linecap="round"/>
+<path class="art-flow" d="M112 247H252" stroke="#0e8ba0" stroke-opacity="0.6" stroke-width="3" stroke-dasharray="16 8" stroke-linecap="round"/>
+<path class="art-flow" d="M112 258H252" stroke="#0e8ba0" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="16 8" stroke-linecap="round"/>
+<path d="M8 190H112L104 262H8z" fill="#475063"/><path d="M8 184H116V194H8z" fill="#7d8696"/><path d="M352 190H248L256 262H352z" fill="#475063"/><path d="M352 184H244V194H352z" fill="#7d8696"/>
+<path d="M108 252V222Q180 176 252 222V252H240V232Q180 194 120 232V252z" fill="#0e8ba0"/>
+<path d="M104 204Q180 158 256 204V214Q180 168 104 214z" fill="#a5eef8"/><path d="M104 211Q180 165 256 211V218Q180 172 104 218z" fill="#22d3ee"/>
+<path d="M132 202V218" stroke="#22d3ee" stroke-width="4"/>
+<path d="M156 192V208" stroke="#22d3ee" stroke-width="4"/>
+<path d="M204 192V208" stroke="#22d3ee" stroke-width="4"/>
+<path d="M228 202V218" stroke="#22d3ee" stroke-width="4"/>
+<rect x="16" y="70" width="104" height="116" rx="8" fill="#0e8ba0" /><rect x="10" y="64" width="104" height="118" rx="8" fill="#aab2c0" /><rect x="15" y="80" width="94" height="97" rx="4" fill="#141926" /><circle cx="20" cy="72" r="2.8" fill="#e5534b"/><circle cx="29" cy="72" r="2.8" fill="#f0a44b"/><circle cx="38" cy="72" r="2.8" fill="#3ecf8e"/>
+<path d="M23 92l4 4l-4 4" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="94" width="44" height="4.6" rx="2.3" fill="#f2f5f9" />
+<path d="M23 107l4 4l-4 4" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="109" width="58" height="4.6" rx="2.3" fill="#98a2b3" />
+<path d="M23 122l4 4l-4 4" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="124" width="36" height="4.6" rx="2.3" fill="#98a2b3" />
+<path d="M23 137l4 4l-4 4" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="139" width="52" height="4.6" rx="2.3" fill="#3ecf8e" />
+<path d="M23 152l4 4l-4 4" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round"/><rect class="art-cur" x="33" y="151" width="7" height="11" fill="#f2f5f9"/>
+<rect x="256" y="34" width="88" height="152" rx="13" fill="#2a5fc4" /><rect x="250" y="30" width="88" height="154" rx="13" fill="#4c8dff" /><rect x="255" y="37" width="78" height="140" rx="8" fill="#e9edf3" /><rect x="255" y="37" width="78" height="19" rx="8" fill="#a9c8ff" /><circle cx="266" cy="46.500" r="5.500" fill="#2a5fc4"/><rect x="276" y="44" width="34" height="5" rx="2.5" fill="#2a5fc4" />
+<rect x="260" y="62" width="58" height="28" rx="6" fill="#fff" stroke="#cfd5df" stroke-width=".8"/><rect x="267" y="69" width="26" height="4.5" rx="2.2" fill="#f0a44b" /><rect x="267" y="77" width="42" height="3.4" rx="1.7" fill="#aab2c0" /><g class="art-msg"><rect x="260" y="96" width="66" height="43" rx="6" fill="#fff" stroke="#cfd5df" stroke-width=".8"/><rect x="267" y="103" width="34" height="4.5" rx="2.2" fill="#4c8dff" /><rect x="267" y="111" width="52" height="3.4" rx="1.7" fill="#aab2c0" /><rect x="267" y="118" width="46" height="3.4" rx="1.7" fill="#aab2c0" /><rect x="267" y="125" width="30" height="3.4" rx="1.7" fill="#aab2c0" /></g><rect x="272" y="145" width="56" height="26" rx="6" fill="#d9f7fb" stroke="#cfd5df" stroke-width=".8"/><rect x="279" y="152" width="22" height="4.5" rx="2.2" fill="#0e8ba0" /><rect x="279" y="160" width="38" height="3.4" rx="1.7" fill="#aab2c0" />
+<g transform="translate(165 157)"><g class="art-go"><rect x="0" y="0" width="30" height="21" rx="4" fill="#fff" stroke="#7d8696" stroke-width="1"/><rect x="5" y="5" width="13" height="3.6" rx="1.8" fill="#4c8dff" /><rect x="5" y="11" width="20" height="2.8" rx="1.4" fill="#aab2c0" /><rect x="5" y="15.5" width="15" height="2.4" rx="1.2" fill="#aab2c0" /></g></g>
+<g transform="translate(162 160)"><g class="art-stop" opacity="0"><circle cx="8" cy="9" r="7" fill="none" stroke="#e5534b" stroke-width="4.5"/><path d="M15 9H33M26 9V16M32 9V15" stroke="#e5534b" stroke-width="4.5" stroke-linecap="round" fill="none"/></g></g>
+<g transform="translate(0 -26)"><path d="M180 88L207 98V124Q207 148 180 161Q153 148 153 124V98z" fill="#23895c"/><path d="M180 95L201 103V124Q201 143 180 154Q159 143 159 124V103z" fill="#3ecf8e"/><path d="M180 95V154Q159 143 159 124V103z" fill="#a9efcf" fill-opacity=".45"/>
+<rect x="171" y="119" width="18" height="15" rx="3" fill="#fff" /><path d="M174.500 119v-5a5.500 5.500 0 0 1 11 0v5" fill="none" stroke="#fff" stroke-width="3"/><circle cx="180" cy="126" r="2.200" fill="#23895c"/></g>
+</svg></svg>

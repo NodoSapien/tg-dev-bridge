@@ -23,6 +23,10 @@
     "flow",
     "terminal"
   ],
+  "places": {
+    "flow": "🤖 AI Agent Primer (Lectura Rápida para Agentes de IA)",
+    "terminal": "🖥️ Uso desde Terminal (CLI)"
+  },
   "flow": [
     {
       "title": "Reporte",
